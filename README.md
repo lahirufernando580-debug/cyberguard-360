@@ -4,7 +4,7 @@ An **Odoo 19-based Cybersecurity Management Platform** designed to help organiza
 
 ---
 
-## 🚀 Overview
+##  Overview
 
 CyberGuard 360 integrates cybersecurity workflows into Odoo 19, providing a centralized module for tracking security data, generating reports, and managing role-based access controls.
 
@@ -15,7 +15,7 @@ CyberGuard 360 integrates cybersecurity workflows into Odoo 19, providing a cent
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```text
 cyberguard-360/
